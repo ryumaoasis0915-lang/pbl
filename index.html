@@ -4,128 +4,123 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>27市町村 PBLネタ帳</title>
-<meta name="claude:search" content="岡山県27市町村と瀬戸内海の島ごとに、学生と取り組むPBL（課題解決型学習）のテーマ案をまとめたネタ帳。海に浮かぶ地図や町・島の名前を選ぶと、テーマ、窓口、難易度、熟度がカードで表示され、分野や難易度で絞り込み、ランダムに一枚引くこともできる。明るい瀬戸内海の色の、船が行き交う地図つきアイデア帳、フィールド一覧。">
+<meta name="claude:search" content="岡山県27市町村と瀬戸内海の島ごとに、学生と取り組むPBL（課題解決型学習）のテーマ案をまとめたネタ帳。海に浮かぶ地図や町・島の名前を選ぶと、テーマ、窓口、難易度、熟度がカードで表示され、分野や難易度で絞り込み、ランダムに一枚引くこともできる。白と紺を基調に、瀬戸内海に船が行き交う地図つきアイデア帳、フィールド一覧。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
---bg:light-dark(#fffdf6,#06222f);--ink:light-dark(#0b3a53,#e6f6f6);--mute:light-dark(#4d7284,#9cc3cc);
---sea1:light-dark(#8fe3e6,#0a3b52);--sea2:light-dark(#22b4d4,#052435);--foam:light-dark(#e3f8f6,#0b3142);
---teal:light-dark(#0aa3b8,#4fd3e0);--coral:#ff6f4e;--lemon:#ffd94a;--leaf:light-dark(#57b86a,#7fd08c);
---line:light-dark(#cfe9ea,#1c4a5c);--card:light-dark(#fff,#0c2c3b);--land1:#a9e08f;--land2:#e2ee7c;--land3:#ffe066}
+--bg:light-dark(#fff,#0b1a23);--ink:light-dark(#10283a,#e4edf0);--mute:light-dark(#5b6f7c,#93a9b3);
+--sea:light-dark(#e6f0f3,#0f2733);--sea2:light-dark(#cfe3e9,#0b1f29);--foam:light-dark(#f3f7f8,#10232d);
+--navy:light-dark(#10283a,#d7e6ea);--onnavy:light-dark(#fff,#0b1a23);--teal:light-dark(#1f7a86,#6fc3cc);--coral:light-dark(#d2452a,#f0775c);
+--line:light-dark(#d5dfe3,#24404d);--card:light-dark(#fff,#0f222c);
+--land0:light-dark(#f4f8f8,#1a3540);--land1:light-dark(#c5dcdc,#2b5a66);--land2:light-dark(#8dbcc0,#3f8591);--land3:light-dark(#3f8a94,#7cc4cc);--coast:light-dark(#fff,#0f2733)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:16px;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Zen Kaku Gothic New","Meiryo","Hiragino Kaku Gothic ProN",sans-serif;overflow-x:clip}
-h1,h2,h3,.num,button{font-family:"Zen Maru Gothic","Meiryo",sans-serif}
-.band{padding-block:clamp(24px,4vw,56px);padding-inline:max(5vw,16px);position:relative}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Noto Sans JP","Meiryo","Hiragino Kaku Gothic ProN",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,.num,.tname{font-family:"Shippori Mincho","Yu Mincho","Hiragino Mincho ProN",serif;font-weight:600}
+button{font-family:inherit}
+.band{padding-block:clamp(28px,4.5vw,64px);padding-inline:max(5vw,16px);position:relative}
 .in{max-width:1240px;margin-inline:auto;position:relative}
 /* hero */
-.hero{background:linear-gradient(var(--sea1),var(--sea2));overflow:hidden;padding-bottom:clamp(60px,8vw,110px)}
-.hero .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(12px,3vw,40px);align-items:center}
-.sun{position:absolute;right:-70px;top:-70px;width:240px;height:240px;border-radius:50%;background:var(--lemon);opacity:.9;animation:sun 7s ease-in-out infinite}
-@keyframes sun{50%{transform:scale(1.07)}}
-h1{font-size:clamp(36px,5.2vw,52px);line-height:1.05;margin:0 0 14px;font-weight:900;color:light-dark(#07405c,#f2fbfb)}
-.lead{font-size:17px;margin:0 0 20px;max-width:29em;color:light-dark(#0b3a53,#d5eef0);font-weight:500}
-.stats{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 22px;padding:0;list-style:none}
-.stats li{background:light-dark(rgba(255,255,255,.72),rgba(255,255,255,.1));border-radius:18px;padding:10px 16px 8px;animation:bob 5s ease-in-out infinite}
-.stats li:nth-child(2){animation-delay:-1.2s}.stats li:nth-child(3){animation-delay:-2.4s}.stats li:nth-child(4){animation-delay:-3.6s}
-@keyframes bob{50%{transform:translateY(-6px) rotate(-1deg)}}
-.stats .num{font-size:clamp(32px,4.2vw,44px);font-weight:900;line-height:1;display:block;color:light-dark(#e2492a,#ff8d70)}
-.stats span{font-size:13px;font-weight:700}
-.draw{appearance:none;border:0;border-radius:999px;background:var(--coral);color:#fff;font-size:18px;font-weight:700;padding:14px 28px;min-height:52px;cursor:pointer;display:inline-flex;align-items:center;gap:10px;box-shadow:0 6px 0 #c9482c;transition:transform .12s,box-shadow .12s}
-.draw:hover{transform:translateY(-2px)}.draw:active{transform:translateY(5px);box-shadow:0 1px 0 #c9482c}
-.draw svg{width:24px;height:24px}.draw.roll svg{animation:roll .6s}
-@keyframes roll{to{transform:rotate(720deg)}}
-button:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
-#map{width:100%;height:auto;display:block;max-height:86vh;overflow:visible}
-#map .muni path{stroke:#fff;stroke-width:2.5;stroke-linejoin:round;cursor:pointer;transition:fill .25s,transform .25s;transform-box:fill-box;transform-origin:center}
-#map .muni:hover path{transform:translateY(-5px) scale(1.03)}
-#map .muni.sel path{fill:var(--coral)!important;animation:pulse 1.6s ease-in-out infinite}
-@keyframes pulse{50%{transform:translateY(-4px) scale(1.04)}}
-#map text{font:700 21px "Zen Maru Gothic","Meiryo",sans-serif;text-anchor:middle;pointer-events:none;fill:#0b3a53}
+.hero{background:linear-gradient(var(--sea),var(--sea2));border-bottom:1px solid var(--line)}
+.hero .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(16px,4vw,64px);align-items:center}
+.sun,.waves{display:none}
+h1{font-size:clamp(36px,5vw,52px);line-height:1.15;margin:0 0 18px;letter-spacing:.04em}
+.lead{font-size:16px;margin:0 0 28px;max-width:28em;color:var(--ink)}
+.stats{display:flex;flex-wrap:wrap;margin:0 0 30px;padding:0;list-style:none;border-top:1px solid var(--navy)}
+.stats li{padding:14px 22px 0 0;margin-right:22px;border-right:1px solid var(--line)}
+.stats li:last-child{border:0;margin:0}
+.stats .num{font-size:clamp(34px,4.2vw,46px);line-height:1;display:block;font-feature-settings:"lnum"}
+.stats span{font-size:13px;color:var(--mute)}
+.draw{appearance:none;border:1px solid var(--navy);border-radius:3px;background:var(--navy);color:var(--onnavy);font-size:15px;font-weight:500;letter-spacing:.06em;padding:13px 26px;min-height:48px;cursor:pointer;display:inline-flex;align-items:center;gap:10px;transition:background .25s,color .25s}
+.draw:hover{background:transparent;color:var(--navy)}
+.draw svg{width:18px;height:18px}.draw.roll svg{animation:roll .7s cubic-bezier(.2,.7,.2,1)}
+@keyframes roll{to{transform:rotate(360deg)}}
+button:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--coral);outline-offset:2px}
+#map{width:100%;height:auto;display:block;max-height:84vh;overflow:visible}
+#map .muni path{stroke:var(--coast);stroke-width:1.6;stroke-linejoin:round;cursor:pointer;transition:fill .3s,opacity .3s}
+#map .muni:hover path{opacity:.78}
+#map .muni.sel path{fill:var(--coral)!important;opacity:1}
+#map text{font:500 19px "Noto Sans JP","Meiryo",sans-serif;text-anchor:middle;pointer-events:none;fill:light-dark(#10283a,#e4edf0)}
+#map .n3 text{fill:light-dark(#fff,#0b1a23)}
 #map .muni.sel text{fill:#fff}
 #map .isl{cursor:pointer}
-#map .isl text{font-size:19px;paint-order:stroke;stroke:light-dark(#e9fbfb,#06222f);stroke-width:5;stroke-linejoin:round;fill:light-dark(#07405c,#e6f6f6)}
-#map .isl .ring{fill:rgba(255,255,255,.28);stroke:#fff;stroke-width:2.5;stroke-dasharray:5 5;transform-box:fill-box;transform-origin:center;animation:spin 14s linear infinite}
-#map .isl .dot{fill:var(--lemon);stroke:#fff;stroke-width:2}
-#map .isl.has .dot{fill:var(--coral)}
-#map .isl.sel .ring{fill:var(--coral);stroke-dasharray:none}
-#map .isl:hover .ring{fill:rgba(255,255,255,.6)}
-@keyframes spin{to{transform:rotate(360deg)}}
-#map .route{fill:none;stroke:#fff;stroke-width:2;stroke-dasharray:2 8;stroke-linecap:round;opacity:.8}
-#map .rip{fill:none;stroke:#fff;stroke-width:2.5;stroke-linecap:round;opacity:.55;animation:drift 6s ease-in-out infinite}
-@keyframes drift{50%{transform:translateX(16px)}}
-.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;font-weight:700;margin-top:4px;color:light-dark(#07405c,#d5eef0)}
-.legend i{display:inline-block;width:14px;height:14px;border-radius:5px;vertical-align:-2px;margin-right:5px;border:1.5px solid #fff}
-.waves{position:absolute;left:0;right:0;bottom:-1px;height:clamp(50px,7vw,90px);width:100%;display:block}
-.waves path{animation:wave 9s ease-in-out infinite alternate}
-.waves path:nth-child(2){animation-duration:6s;animation-direction:alternate-reverse}
-@keyframes wave{to{transform:translateX(-80px)}}
+#map .isl text{font-size:17px;paint-order:stroke;stroke:var(--sea2);stroke-width:5;stroke-linejoin:round}
+#map .isl .ring{fill:none;stroke:var(--navy);stroke-width:1.2;opacity:.55;transition:opacity .3s}
+#map .isl .dot{fill:var(--bg);stroke:var(--navy);stroke-width:1.6}
+#map .isl.has .dot{fill:var(--navy)}
+#map .isl.sel .ring{stroke:var(--coral);opacity:1;stroke-width:2}#map .isl.sel .dot{fill:var(--coral);stroke:var(--coral)}
+#map .isl:hover .ring{opacity:1}
+#map .isl ellipse{fill:var(--land0);stroke:var(--navy);stroke-width:1;stroke-dasharray:2 3}
+#map .route{fill:none;stroke:var(--navy);stroke-width:1;stroke-dasharray:1 6;stroke-linecap:round;opacity:.5}
+#map .boat{fill:var(--navy)}
+#map .rip{fill:none;stroke:var(--navy);stroke-width:1;stroke-linecap:round;opacity:.16;animation:drift 9s ease-in-out infinite}
+@keyframes drift{50%{transform:translateX(10px)}}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;margin-top:8px;color:var(--mute)}
+.legend i{display:inline-block;width:12px;height:12px;vertical-align:-1px;margin-right:6px;border:1px solid var(--line)}
 /* strip */
-.strip{padding-block:6px 14px}
-.row{display:flex;align-items:center;gap:10px;margin-top:8px}
-.row>span{flex:none;font-size:13px;font-weight:700;color:var(--mute);width:2.6em}
-.scroll{overflow-x:auto;display:flex;gap:8px;padding:4px 2px 6px;scrollbar-width:thin}
+.strip{padding-block:14px;border-bottom:1px solid var(--line)}
+.row{display:flex;align-items:center;gap:12px}.row+.row{margin-top:6px}
+.row>span{flex:none;font-size:13px;color:var(--mute);width:2.6em;letter-spacing:.1em}
+.scroll{overflow-x:auto;display:flex;gap:6px;padding:4px 2px 6px;scrollbar-width:thin}
 .scroll button{flex:none}
-.chip{appearance:none;border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;min-height:44px;font-size:15px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:7px;transition:background .2s,color .2s,border-color .2s,transform .15s}
-.chip:hover{transform:translateY(-2px);border-color:var(--teal)}
-.chip b{font-weight:700;font-size:13px;background:var(--foam);border-radius:99px;padding:1px 8px;color:var(--mute)}
-.chip[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:light-dark(#fff,#042330)}
-.chip.is[aria-pressed=true]{background:var(--coral);border-color:var(--coral);color:#fff}
-.chip[aria-pressed=true] b{background:rgba(255,255,255,.3);color:inherit}
-.chip svg{width:18px;height:18px}
+.chip{appearance:none;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:3px;padding:8px 13px;min-height:44px;font-size:14px;font-weight:500;cursor:pointer;display:inline-flex;align-items:center;gap:8px;transition:background .2s,color .2s,border-color .2s}
+.chip:hover{border-color:var(--navy)}
+.chip b{font-weight:400;font-size:13px;color:var(--mute);font-feature-settings:"tnum"}
+.chip[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:var(--onnavy)}
+.chip[aria-pressed=true] b{color:inherit;opacity:.7}
+.chip svg{width:16px;height:16px;opacity:.7}
 /* town */
-h2{font-size:clamp(26px,3.4vw,38px);line-height:1.1;margin:0 0 6px;font-weight:900}
-.town{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(18px,3vw,44px);align-items:start}
-.area{font-size:14px;color:var(--mute);font-weight:700}
-.tname{font-size:clamp(40px,6vw,68px);font-weight:900;line-height:1.05;margin:2px 0 12px;font-family:"Zen Maru Gothic","Meiryo",sans-serif;color:var(--teal);animation:rise .45s both}
-@keyframes rise{from{opacity:0;transform:translateY(14px)}}
-.note{margin:0 0 18px;font-size:16px}
-dl{margin:0;display:grid;gap:14px}
-dt{font-size:13px;font-weight:700;color:var(--mute);display:flex;align-items:center;gap:6px;margin-bottom:3px}
-dt svg{width:17px;height:17px;color:var(--teal)}
-dd{margin:0;font-size:15px;line-height:1.55}
-dd ul{margin:0;padding:0;list-style:none}dd li+li{margin-top:2px}
+h2{font-size:clamp(26px,3.2vw,36px);line-height:1.25;margin:0 0 6px;letter-spacing:.04em;padding-top:18px;border-top:1px solid var(--navy)}
+.town{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(20px,4vw,64px);align-items:start}
+.area{font-size:13px;color:var(--mute);letter-spacing:.12em}
+.tname{font-size:clamp(40px,5.6vw,64px);line-height:1.15;margin:4px 0 16px;letter-spacing:.04em;animation:rise .5s both}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}}
+.note{margin:0 0 22px;font-size:15px}
+dl{margin:0;display:grid}
+dl>div{padding:14px 0;border-top:1px solid var(--line)}
+dt{font-size:13px;color:var(--mute);display:flex;align-items:center;gap:7px;margin-bottom:4px}
+dt svg{width:15px;height:15px}
+dd{margin:0;font-size:15px;line-height:1.65}
+dd ul{margin:0;padding:0;list-style:none}
 .none{color:var(--mute)}
-.islbox{background:var(--foam);border-radius:18px;padding:14px 16px;margin-top:18px;animation:rise .45s both}
-.islbox h3{display:flex;align-items:center;gap:8px;color:light-dark(#e2492a,#ff8d70);font-size:24px;margin-bottom:4px}
-.islbox h3 svg{width:24px;height:24px}
-.islbox p{margin:0 0 8px;font-size:15px}
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px}
-.card{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:18px 18px 14px;display:flex;flex-direction:column;gap:10px;animation:pop .4s both;animation-delay:calc(var(--i,0)*45ms);transition:transform .2s,box-shadow .2s,border-color .2s}
-.card:hover{transform:translateY(-5px) rotate(-.4deg);border-color:var(--teal);box-shadow:0 10px 0 var(--foam)}
-@keyframes pop{from{opacity:0;transform:translateY(16px) scale(.96)}}
-.card.hit{border-color:var(--coral);box-shadow:0 0 0 5px color-mix(in srgb,var(--coral) 30%,transparent);animation:hit .8s}
-@keyframes hit{0%{transform:scale(.8) rotate(-6deg)}50%{transform:scale(1.06) rotate(2deg)}75%{transform:scale(.98) rotate(-1deg)}}
-.top{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;font-size:13px;font-weight:700}
-.st{border-radius:99px;padding:2px 11px}
-.st.run{background:var(--teal);color:light-dark(#fff,#042330)}.st.talk{background:var(--coral);color:#fff}.st.idea{background:var(--lemon);color:#4a3b00}
-.cat{display:inline-flex;align-items:center;gap:4px;color:var(--teal)}.cat svg{width:16px;height:16px}
-.itag{display:inline-flex;align-items:center;gap:4px;color:light-dark(#e2492a,#ff8d70)}.itag svg{width:16px;height:16px}
-.town-tag{appearance:none;border:0;background:none;padding:0;color:var(--mute);font:inherit;font-weight:700;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
-h3{font-size:19px;line-height:1.35;margin:0;font-weight:700}
-.card p{margin:0;font-size:15px;line-height:1.6}
-.get{background:var(--foam);border-radius:12px;padding:8px 11px;font-size:14px!important}
-.get b{color:var(--teal)}
-.meta{margin-top:auto;display:grid;gap:5px;font-size:14px;border-top:2px dotted var(--line);padding-top:10px}
-.meta div{display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:6px}
-.meta span:first-child{color:var(--mute);font-weight:700;font-size:13px;padding-top:1px}
-.lv{display:inline-flex;gap:3px;vertical-align:-2px;margin-right:6px}
-.lv i{width:11px;height:14px;border-radius:50%;border:2px solid var(--leaf)}.lv i.on{background:var(--leaf)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.card{background:var(--card);padding:22px 22px 18px;display:flex;flex-direction:column;gap:12px;animation:pop .5s both;animation-delay:calc(var(--i,0)*40ms);transition:background .25s;position:relative}
+.card:hover{background:var(--foam)}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}}
+.card.hit{outline:2px solid var(--coral);outline-offset:-2px;z-index:1}
+.top{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;font-size:13px;color:var(--mute)}
+.st{display:inline-flex;align-items:center;gap:6px;color:var(--ink);font-weight:500}
+.st::before{content:"";width:8px;height:8px;border-radius:50%;border:1.5px solid var(--navy)}
+.st.run::before{background:var(--navy)}.st.talk::before{background:var(--coral);border-color:var(--coral)}
+.cat{display:inline-flex;align-items:center;gap:4px}.cat svg,.itag svg{width:14px;height:14px}
+.itag{display:inline-flex;align-items:center;gap:4px;color:var(--coral)}
+.town-tag{appearance:none;border:0;background:none;padding:0;color:var(--ink);font:inherit;cursor:pointer;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px}
+.town-tag:hover{text-decoration-color:var(--navy)}
+h3{font-size:18px;line-height:1.5;margin:0;font-weight:700;letter-spacing:.01em}
+.card p{margin:0;font-size:14.5px;line-height:1.75}
+.get{border-left:2px solid var(--teal);padding-left:12px;font-size:14px!important}
+.get b{display:block;font-size:13px;font-weight:500;color:var(--teal)}
+.meta{margin-top:auto;display:grid;gap:4px;font-size:14px;border-top:1px solid var(--line);padding-top:12px}
+.meta div{display:grid;grid-template-columns:4.4em minmax(0,1fr);gap:6px}
+.meta span:first-child{color:var(--mute);font-size:13px;padding-top:1px}
+.lv{display:inline-flex;gap:3px;vertical-align:1px;margin-right:8px}
+.lv i{width:14px;height:4px;background:var(--line)}.lv i.on{background:var(--navy)}
 .src{font-size:13px;color:var(--mute)}
-.blank{border:2.5px dashed var(--line);border-radius:20px;padding:26px;color:var(--mute);text-align:center;font-weight:700}
-.sub{font-size:15px;font-weight:700;color:var(--mute);margin:22px 0 10px}
+.blank{background:var(--card);padding:34px 22px;color:var(--mute);text-align:center;grid-column:1/-1}
+#tmain>.blank{border:1px dashed var(--line)}
+.sub{font-size:13px;color:var(--mute);letter-spacing:.1em;margin:28px 0 10px}
 /* all */
-.all{background:var(--foam)}
-.filters{display:grid;gap:10px;margin:16px 0 20px}
-.frow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.frow>span{font-size:13px;font-weight:700;color:var(--mute);width:4.2em;flex:none}
-#q{font:inherit;font-size:16px;border:2px solid var(--line);border-radius:999px;padding:10px 18px;min-height:44px;background:var(--card);color:var(--ink);width:min(100%,340px)}
-.count{font-weight:700;margin:0 0 12px}
-footer{font-size:13px;color:var(--mute);padding:20px max(5vw,16px) 36px;background:var(--foam)}
+.all{background:var(--foam);border-top:1px solid var(--line)}
+.filters{display:grid;gap:8px;margin:22px 0 24px}
+.frow{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.frow>span{font-size:13px;color:var(--mute);width:4.4em;flex:none}
+#q{font:inherit;font-size:16px;border:1px solid var(--line);border-radius:3px;padding:10px 14px;min-height:44px;background:var(--card);color:var(--ink);width:min(100%,340px)}
+.count{margin:0 0 12px;font-size:14px;color:var(--mute)}
+footer{font-size:13px;color:var(--mute);padding:24px max(5vw,16px) 40px;background:var(--foam);border-top:1px solid var(--line)}
 footer p{max-width:1240px;margin:0 auto 6px}
-@media(max-width:860px){.hero .in,.town{grid-template-columns:minmax(0,1fr)}#map{max-height:none}.sun{width:150px;height:150px;right:-50px;top:-50px}}
+@media(max-width:860px){.hero .in,.town{grid-template-columns:minmax(0,1fr)}#map{max-height:none}.stats li{padding-right:14px;margin-right:14px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -134,7 +129,7 @@ footer p{max-width:1240px;margin:0 auto 6px}
   <div class="sun" aria-hidden="true"></div>
   <div class="in">
   <div>
-    <h1>27市町村<br>PBLネタ帳</h1>
+    <h1>岡山27市町村<br>PBLネタ帳</h1>
     <p class="lead">山にも、まちにも、瀬戸内の島にも。岡山には学生と一緒にやれそうなことが転がっています。これまでの打合せやフィールドノートから拾ったネタを、町ごと・島ごとに一枚ずつ。</p>
     <ul class="stats">
       <li><b class="num" id="s1">0</b><span>枚のネタ</span></li>
@@ -142,11 +137,11 @@ footer p{max-width:1240px;margin:0 auto 6px}
       <li><b class="num" id="s3">0</b><span>件は話が出た</span></li>
       <li><b class="num" id="s4">0</b><span>つの島</span></li>
     </ul>
-    <button class="draw" id="draw" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8.5" cy="8.5" r="1"/><circle cx="15.5" cy="15.5" r="1"/><circle cx="12" cy="12" r="1"/></svg>今日のネタを一枚引く</button>
+    <button class="draw" id="draw" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8.5" cy="8.5" r="1"/><circle cx="15.5" cy="15.5" r="1"/><circle cx="12" cy="12" r="1"/></svg>ネタを一枚引く</button>
   </div>
   <div>
     <svg id="map" role="group" aria-label="岡山県27市町村と瀬戸内海の島の地図。町や島を選ぶとネタが表示されます"></svg>
-    <div class="legend"><span><i style="background:var(--land3)"></i>ネタ3枚以上</span><span><i style="background:var(--land2)"></i>2枚</span><span><i style="background:var(--land1)"></i>1枚</span><span><i style="background:var(--coral)"></i>選択中</span><span><i style="background:var(--lemon);border-radius:50%"></i>島</span></div>
+    <div class="legend"><span><i style="background:var(--land3)"></i>ネタ3枚以上</span><span><i style="background:var(--land2)"></i>2枚</span><span><i style="background:var(--land1)"></i>1枚</span><span><i style="background:var(--coral)"></i>選択中</span><span><i style="background:var(--navy);border-radius:50%;width:8px;height:8px"></i>島</span></div>
   </div>
   </div>
   <svg class="waves" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
@@ -181,9 +176,9 @@ footer p{max-width:1240px;margin:0 auto 6px}
 
 <footer>
   <p>熟度の見かた：「動いている」は実施中・実施が決まっているもの、「話が出た」は打合せや現場で相手と話題になったもの、「ひらめき」は記録（人と場所のリサーチなど）から起こした案で、相手にはまだ相談していないものです。</p>
-  <p>難易度の見かた：しるし1つ＝ふらっと（1日から）、2つ＝かよう（数回から半年）、3つ＝どっぷり（滞在・研究・長期）。</p>
-  <p>地図の島は見やすいように印を大きくしています。船の点線は主な航路のイメージです。直島は香川県ですが、玉野市の宇野港が玄関口なので載せています。</p>
-  <p>内部用の作業メモです。お名前や肩書は記録の時点のもので、連絡の前に現在の所属を確かめ、公開するときはご本人の了解をとってください。2026年12月18日時点。OLIVE｜おかやま地域未来共創プラットフォーム</p>
+  <p>難易度の見かた：線1本＝ふらっと（1日から）、2本＝かよう（数回から半年）、3本＝どっぷり（滞在・研究・長期）。</p>
+  <p>島の位置は印で示しています。船の点線は主な航路のイメージです。直島は香川県ですが、玉野市の宇野港が玄関口なので載せています。</p>
+  <p>内部用の作業メモです。お名前や肩書は記録の時点のもので、連絡の前に現在の所属を確かめ、公開するときはご本人の了解をとってください。2026年12月20日時点。OLIVE｜おかやま地域未来共創プラットフォーム</p>
 </footer>
 
 <script>var CATS = [
@@ -409,21 +404,21 @@ window.claude?.hot?.snapshot?.(()=>({sel,isl,fc,fl,fs,q}));
 const lvHtml=n=>n?`<span class="lv" aria-hidden="true">${[1,2,3].map(i=>`<i class="${i<=n?'on':''}"></i>`).join('')}</span>${LV[n]}`:'<span class="none">これから</span>';
 const card=(x,i,showTown)=>{const id=NETA.indexOf(x);return `<article class="card${id===hit?' hit':''}" id="n${showTown?'a':'t'}${id}" style="--i:${Math.min(i,12)}">
  <div class="top"><span class="st ${x.st}">${STAGES[x.st]}</span>${x.isl?`<span class="itag">${ico('isle')}${esc(x.isl)}</span>`:''}${x.c.map(c=>`<span class="cat">${ico(c)}${catName[c]}</span>`).join('')}${showTown?`<button class="town-tag" type="button" data-m="${esc(x.m)}" data-i="${esc(x.isl||'')}">${esc(x.m)}</button>`:''}</div>
- <h3>${esc(x.t)}</h3><p>${esc(x.d)}</p>${x.get?`<p class="get"><b>学生が得るもの</b>　${esc(x.get)}</p>`:''}
+ <h3>${esc(x.t)}</h3><p>${esc(x.d)}</p>${x.get?`<p class="get"><b>学生が得るもの</b>${esc(x.get)}</p>`:''}
  <div class="meta"><div><span>窓口</span><span>${x.who?esc(x.who):'<span class="none">これから</span>'}</span></div><div><span>難易度</span><span>${lvHtml(x.lv)}</span></div><div><span>出どころ</span><span class="src">${esc(x.src)}</span></div></div></article>`};
 
 function drawMap(){
- const M=OKAYAMA_MAP, col=n=>n>=3?'var(--land3)':n===2?'var(--land2)':n===1?'var(--land1)':'#eef7ee';
+ const M=OKAYAMA_MAP, col=n=>n>=3?'var(--land3)':n===2?'var(--land2)':n===1?'var(--land1)':'var(--land0)';
  $('map').setAttribute('viewBox',`-10 -6 ${M.w+40} ${M.h+12}`);
  const rip=[[60,640],[300,930],[420,905],[470,965],[640,860],[720,800],[800,720],[850,860],[90,900]].map(([x,y],k)=>`<path class="rip" style="animation-delay:-${k*.7}s" d="M${x} ${y}q9-9 18 0t18 0t18 0"/>`).join('');
  const routes=[['r1','M520 818 L567 841'],['r2','M192 836 L204 894 L222 912 L251 939 L216 987'],['r3','M772 588 L800 616']];
- const boat=(id,dur)=>`<g fill="#fff"><path d="M-11 0h22l-5 7h-12zM-2 -2v-11l9 11z"/>${calm?'':`<animateMotion dur="${dur}s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear"><mpath href="#${id}"/></animateMotion>`}</g>`;
+ const boat=(id,dur)=>`<g class="boat"><path d="M-8 0h16l-4 5h-8zM-1 -2v-8l6 8z"/>${calm?'':`<animateMotion dur="${dur}s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear"><mpath href="#${id}"/></animateMotion>`}</g>`;
  $('map').innerHTML=rip+routes.map(([id,d])=>`<path id="${id}" class="route" d="${d}"/>`).join('')+
  M.muni.map(m=>{const n=byM[m.name].length,s=m.name.replace(/[市町村]$/,'');
-  return `<g class="muni${m.name===sel&&!isl?' sel':''}" data-m="${m.name}" tabindex="0" role="button" aria-label="${m.name} ネタ${n}枚"><path d="${m.d}" fill="${col(n)}"/><text x="${m.cx}" y="${m.cy+7}">${s}</text></g>`}).join('')+
- ISLANDS.map(i=>{const n=byI[i.n].length,r=i.r||12;
-  return `<g class="isl${n?' has':''}${i.n===isl?' sel':''}" data-i="${i.n}" tabindex="0" role="button" aria-label="${i.n} ネタ${n}枚">${i.out?`<ellipse cx="${i.x}" cy="${i.y}" rx="8" ry="11" fill="#eef7ee" stroke="#fff" stroke-width="2"/>`:''}<circle class="ring" cx="${i.x}" cy="${i.y}" r="${r+4}"/><circle class="dot" cx="${i.x}" cy="${i.y}" r="5"/><text x="${i.x+i.lx}" y="${i.y+i.ly}" style="text-anchor:${i.a}">${i.n}</text></g>`}).join('')+
- boat('r1',9)+boat('r2',26)+boat('r3',8);
+  return `<g class="muni n${Math.min(n,3)}${m.name===sel&&!isl?' sel':''}" data-m="${m.name}" tabindex="0" role="button" aria-label="${m.name} ネタ${n}枚"><path d="${m.d}" fill="${col(n)}"/><text x="${m.cx}" y="${m.cy+7}">${s}</text></g>`}).join('')+
+ ISLANDS.map(i=>{const n=byI[i.n].length,r=i.r||9;
+  return `<g class="isl${n?' has':''}${i.n===isl?' sel':''}" data-i="${i.n}" tabindex="0" role="button" aria-label="${i.n} ネタ${n}枚">${i.out?`<ellipse cx="${i.x}" cy="${i.y}" rx="8" ry="11"/>`:''}<circle class="ring" cx="${i.x}" cy="${i.y}" r="${r+3}"/><circle class="dot" cx="${i.x}" cy="${i.y}" r="3.5"/><text x="${i.x+i.lx}" y="${i.y+i.ly}" style="text-anchor:${i.a}">${i.n}</text></g>`}).join('')+
+ boat('r1',16)+boat('r2',44)+boat('r3',14);
 }
 function center(box){const cur=box.querySelector('[aria-pressed=true]');if(cur)box.scrollLeft=cur.offsetLeft-box.offsetLeft-box.clientWidth/2+cur.offsetWidth/2}
 function drawStrip(){
